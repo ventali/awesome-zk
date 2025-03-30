@@ -464,7 +464,7 @@ More specific to ZK:
 
 ## Validator Services
 
-- [ZK Validator](https://zkvalidator.com/)
+- [ZK Validator](https://zkv.xyz/)
 
 ## Books
 
