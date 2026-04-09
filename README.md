@@ -213,6 +213,7 @@ More specific to ZK:
 #### Payment
 
 - [Zcash: a privacy-protecting, digital currency](https://z.cash/technology/)
+- [ZAP1: structured memo protocol for Zcash with BLAKE2b Merkle commitments and Orchard shielded anchoring](https://github.com/Frontier-Compute/zap1) and their [verification crate](https://github.com/Frontier-Compute/zap1-verify)
 - [Monero: private, decentralized cryptocurrency](https://www.getmonero.org/)
 - [Manta: a Plug and Play Private DeFi Stack](https://www.manta.network/)
 - [SwapCT: Swap Confidential Transactions for Privacy-Preserving Multi-Token Exchanges](https://eprint.iacr.org/2021/631.pdf)
