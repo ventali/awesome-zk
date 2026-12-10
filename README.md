@@ -311,6 +311,7 @@ More specific to ZK:
 
 #### Machine Learning
 
+- [AegisProof-mini](https://github.com/zenoamo/AegisProof-mini) - Experimental Groth16 reference implementation with a zero-knowledge learning prototype that proves accuracy thresholds without revealing exact accuracy or weights.
 - [Checks and balances: Machine Learning and zero-knowledge proofs](https://a16zcrypto.com/posts/article/checks-and-balances-machine-learning-and-zero-knowledge-proofs/)
 - [zk-MNIST: web frontend app + Jupyter notebook with ML model generation](https://github.com/0xZKML/zk-mnist) and their [demo](https://zkmnist.netlify.app/)
 - [zkCNN: GKR-based zero-knowledge proof protocol for CNN model inference](https://github.com/TAMUCrypto/zkCNN) and their [paper](https://eprint.iacr.org/2021/673.pdf)
